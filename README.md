@@ -1,7 +1,7 @@
 <div align="center">
 
 # 📦 FulfillMesh
-### AI-Powered Fulfillment & Last-Mile Optimization Engine
+### AI-Powered Fulfillment & Last-Mile Optimization Enginee
 
 *Eliminating cost leakage in retail supply chains through real-time, graph-based decision intelligence — now with a natural-language query layer powered by Claude.*
 
